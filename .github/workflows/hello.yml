@@ -1,4 +1,3 @@
-cat > .github/workflows/hello.yml << 'EOF'
 name: Hello HW2
 run-name: ${{ github.actor }} - HW2 (${{ github.event_name }})
 on:
