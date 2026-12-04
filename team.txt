@@ -1,3 +1,3 @@
 project: oss-hw2-1389
 owner: leegyuwon
-status: main-leegyuwon
+status: merged-1389 by leegyuwon
